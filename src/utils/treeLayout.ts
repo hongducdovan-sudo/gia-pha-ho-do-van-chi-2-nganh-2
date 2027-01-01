@@ -19,8 +19,8 @@ export const CARD_HEADER_H = 24; // top bar (py-1 + 10px text)
 export const NAME_LINE_H = 19; // 12px bold, leading 1.4 — roomy so Vietnamese tone marks (dấu) on capitals are never clipped
 export const LIFE_LINE_H = 14; // 10px life text (years)
 export const ROW_PAD_H = 6; // py-0.5 + spacing inside a row block
-export const WIFE_ROW_H = 39; // lệnh 023: tên 17 (11px, leading 1.45 + 1px) + năm 14 + đệm 4 + viền 1 + dư 3 cho dấu chồng (Ễ, Ỗ) — 35 cũ thiếu 2px nên iPhone cắt đầu dấu
-export const WIFE_ROW_COMPACT_H = 23; // edit mode with 3 wives: name only, no life line (23 = tên 17 + đệm 4 + dư 2 cho dấu chồng)
+export const WIFE_ROW_H = 46; // lệnh 023: tên 17 (11px, leading 1.45 + 1px) + năm 14 + đệm 4 + viền 1 + dư 3 cho dấu chồng (Ễ, Ỗ) — 35 cũ thiếu 2px nên iPhone cắt đầu dấu
+export const WIFE_ROW_COMPACT_H = 28; // edit mode with 3 wives: name only, no life line (23 = tên 17 + đệm 4 + dư 2 cho dấu chồng)
 export const EDIT_ROW_H = 22; // admin controls row at the card bottom (edit mode only)
 export const CARD_BOTTOM_PAD_H = 6;
 // Bản Nâng cấp: ảnh đại diện tròn trên ô cây. Ảnh nằm bên trái khối tên;
