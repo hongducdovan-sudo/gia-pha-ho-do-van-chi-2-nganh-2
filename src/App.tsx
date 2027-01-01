@@ -440,26 +440,34 @@ export function App() {
   // client-side by the store (serverless auth is a later step).
   if (store.role === 'guest') {
     return (
-      <div className="h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[#7a0d12] px-3 py-3">
-        <div className="cover-do-vang-kim relative w-full max-w-3xl max-h-full overflow-y-auto rounded-[28px] px-5 py-8 sm:px-12 sm:py-10 text-center">
-          <div className="pointer-events-none absolute inset-3 rounded-[22px] border border-[#e9c46a]/80" />
-          <div className="pointer-events-none absolute inset-5 rounded-[18px] border border-[#e9c46a]/50" />
-          <h1 className="chu-vang-kim font-display uppercase leading-tight">
-            <span className="block text-[1.7rem] sm:text-5xl font-extrabold tracking-[0.04em]">GIA PHẢ DÒNG TỘC</span>
-            <span className="mt-2 block text-5xl sm:text-7xl font-black tracking-[0.06em]">HỌ ĐỖ VĂN</span>
-            <span className="mt-3 block text-xl sm:text-3xl font-extrabold tracking-[0.18em]">CHI HAI - NGÀNH HAI</span>
+      <div className="h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,#fdf6e9_0%,#faf3e3_55%,#f3e3c8_100%)] text-stone-900 px-4">
+        <div className="relative w-full max-w-xl">
+          <img
+            src="/images/ui-title-banner.png"
+            alt="Gia phả dòng tộc"
+            className="w-full h-auto rounded-xl shadow-lg border-2 border-amber-700/40"
+          />
+        </div>
+        <div className="cover-do-vang-kim mt-6 max-w-md w-full rounded-3xl p-7 sm:p-8 text-center">
+          <h1 className="chu-vang-kim font-chieu-thu uppercase leading-none">
+            <span className="block text-[2rem] sm:text-4xl tracking-[0.06em]">GIA PHẢ DÒNG TỘC</span>
+            {store.settings.ten_ho?.trim() ? (
+              <span className="mt-1.5 block text-4xl sm:text-5xl tracking-[0.1em]">
+                HỌ {store.settings.ten_ho.trim().toLocaleUpperCase('vi-VN')}
+              </span>
+            ) : null}
           </h1>
-          <p className="mt-6 text-2xl sm:text-4xl font-bold leading-snug text-[#ffe9b8] [text-shadow:0_2px_6px_rgba(0,0,0,0.55)]">
-            “Cây có cội, nước có nguồn.<br />Người có tổ, có tông.”
+          <p className="font-thu-phap mt-4 text-[2rem] sm:text-4xl font-bold leading-snug text-black [text-shadow:0_1px_0_rgba(255,220,140,0.45)]">
+            “{cauDaoHieu}”
           </p>
           <button
             type="button"
             onClick={() => { danhDauDaXemChao(); setLoginModalOpen(true); }}
-            className="nut-vao-gia-pha relative mt-8 w-full max-w-md min-h-[56px] rounded-2xl px-6 py-3 cursor-pointer transition"
+            className="nut-vao-gia-pha mt-7 w-full min-h-[52px] rounded-2xl px-6 py-3 cursor-pointer transition"
           >
-            <span className="text-xl font-extrabold tracking-wide text-[#ffe9b8]">Vào xem gia phả</span>
+            <span className="chu-vang-kim text-lg font-extrabold tracking-wide">Vào xem gia phả</span>
           </button>
-          <p className="mt-5 text-sm sm:text-base font-medium text-[#ffe9b8]">
+          <p className="mt-4 text-xs sm:text-[13px] font-medium text-amber-100/95">
             Đăng nhập bằng mật khẩu Thành Viên hoặc Admin
           </p>
         </div>
