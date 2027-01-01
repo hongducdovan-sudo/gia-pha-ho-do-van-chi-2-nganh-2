@@ -378,7 +378,7 @@ export function PrintModal({ open, onClose, members, settings, avatarUrls, isAdm
               Đang chọn: <b>{choiceInfo.title}</b> — khổ 120×240 đủ đời — <b>{scopeCount} người</b>
             </div>
             <div className="text-xs text-stone-500 mb-2">{planInfo}</div>
-            <div className="rounded-xl border border-stone-200 bg-[#f7ead0] overflow-auto max-h-[46vh]">
+            <div className="rounded-xl border border-stone-200 bg-[#faf3e3] overflow-auto max-h-[46vh]">
               {previewState.kind === 'loading' && (
                 <div className="p-8 text-center text-sm text-stone-600">
                   Đang vẽ ảnh xem trước…
