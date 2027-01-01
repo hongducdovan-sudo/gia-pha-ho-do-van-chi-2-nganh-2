@@ -12,7 +12,7 @@ export const CARD_HEIGHT = 104; // legacy fallback / default; layout uses family
 // top. The layout reserves the doubled (visual) width/height so children and
 // connectors sit below the enlarged card; the renderer draws the card at 1x
 // and scales it with CSS so all inner text stays proportional and crisp.
-export const ROOT_SCALE = 2;
+export const ROOT_SCALE = 2.6;
 export const ROOT_DRAGON_H = 40; // scroll-banner strip height in the unscaled card (80px visually); matches the banner image aspect (~4.75:1) so it is not cropped
 
 export const CARD_HEADER_H = 24; // top bar (py-1 + 10px text)
