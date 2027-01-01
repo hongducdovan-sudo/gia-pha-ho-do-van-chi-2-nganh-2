@@ -17,9 +17,9 @@ const dinh = roleColors('xuat_dinh');
 const dau = roleColors('vo_dau');
 const gai = roleColors('con_gai');
 
-kiem('suất đinh đỏ', dinh.headerHex === '#991b1b' && dinh.topBarClass.includes('bg-red-800') && dinh.linkTextClass === 'text-red-800' && dinh.chipClass.includes('border-red-700'));
-kiem('vợ/con dâu đen', dau.headerHex === '#292524' && dau.topBarClass.includes('bg-stone-800') && dau.linkTextClass === 'text-stone-900' && dau.chipClass.includes('border-stone-800'));
-kiem('con gái xanh', gai.headerHex === '#0369a1' && gai.topBarClass.includes('bg-sky-700') && gai.linkTextClass === 'text-sky-800' && gai.chipClass.includes('border-sky-700'));
+kiem('suất đinh nâu hồng pastel', dinh.headerHex === '#b5654d' && dinh.topBarClass.includes('bg-[#b5654d]') && dinh.linkTextClass === 'text-[#a85438]' && dinh.chipClass.includes('border-[#c98a6b]'));
+kiem('vợ/con dâu nâu nhạt pastel', dau.headerHex === '#7d6a58' && dau.topBarClass.includes('bg-[#7d6a58]') && dau.linkTextClass === 'text-[#4a3828]' && dau.chipClass.includes('border-[#a68f76]'));
+kiem('con gái hồng pastel', gai.headerHex === '#c47b8a' && gai.topBarClass.includes('bg-[#c47b8a]') && gai.linkTextClass === 'text-[#a85a6b]' && gai.chipClass.includes('border-[#d8a3ae]'));
 kiem('ba màu khác nhau', new Set([dinh.headerHex, dau.headerHex, gai.headerHex]).size === 3);
 
 for (const file of [

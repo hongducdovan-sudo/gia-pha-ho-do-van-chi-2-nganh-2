@@ -694,7 +694,7 @@ export const OrgChartCanvas: React.FC<OrgChartCanvasProps> = ({
   }, []);
 
   return (
-    <div className="relative flex-1 w-full h-full overflow-hidden bg-[#f7ead0] select-none">
+    <div className="relative flex-1 w-full h-full overflow-hidden bg-[#faf3e3] select-none">
       {/* Heritage header strip — ghim ở đầu cây như cũ (ảnh chiếu thư đỏ).
           Lệnh 023: nằm DƯỚI lớp cây (vùng cây z-[6]) — trước đây băng rồng
           đè lên thẻ khi kéo/phóng to trên điện thoại (che "Đời…").
@@ -1271,7 +1271,7 @@ const OrgMemberCard: React.FC<OrgMemberCardProps> = React.memo(
             <img
               src="/images/ui-title-banner.png"
               alt="Gia phả dòng tộc"
-              className="w-full h-full object-contain bg-[#f7ead0]"
+              className="w-full h-full object-contain bg-[#faf3e3]"
               draggable={false}
             />
           </div>
