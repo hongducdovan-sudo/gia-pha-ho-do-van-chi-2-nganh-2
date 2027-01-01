@@ -440,7 +440,7 @@ export function App() {
   // client-side by the store (serverless auth is a later step).
   if (store.role === 'guest') {
     return (
-      <div className="h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,#fff3d6_0%,#f7ead0_55%,#ecd9ae_100%)] text-stone-900 px-4">
+      <div className="h-dvh w-screen flex flex-col items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_top,#fdf6e9_0%,#faf3e3_55%,#f3e3c8_100%)] text-stone-900 px-4">
         <div className="relative w-full max-w-xl">
           <img
             src="/images/ui-title-banner.png"
