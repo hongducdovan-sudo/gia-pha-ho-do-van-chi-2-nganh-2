@@ -1197,7 +1197,7 @@ const OrgMemberCard: React.FC<OrgMemberCardProps> = React.memo(
       (avatarUrls?.get(member.id) ? AVATAR_PRIMARY_PX + 6 : 0) -
       (rightColW ? rightColW + 4 : 0) -
       (member.xac_nhan === 'da_xac_nhan' ? XAC_NHAN_BADGE_PX : 0);
-    const nameFontSize = fitNameFontSize(member.ho_ten, nameAvailPx, 12);
+    const nameFontSize = fitNameFontSize(member.ho_ten, nameAvailPx, card.isFounder ? 15 : 12);
 
     const ocrFlag = hasOcrWarningText(member.ghi_chu);
 
@@ -1492,7 +1492,7 @@ const OrgMemberCard: React.FC<OrgMemberCardProps> = React.memo(
                           (avatarUrls?.get(wife.id) ? AVATAR_WIFE_PX + 6 : 0) -
                           (wife.trang_thai === 'da_mat' && wife.ngay_gio_am ? 58 : 0) -
                           (wife.xac_nhan === 'da_xac_nhan' ? XAC_NHAN_BADGE_PX : 0),
-                        11,
+                        card.isFounder ? 14 : 11,
                       ),
                     }}
                     title={wife.ho_ten}
