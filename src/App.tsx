@@ -448,28 +448,18 @@ export function App() {
             className="w-full h-auto rounded-xl shadow-lg border-2 border-amber-700/40"
           />
         </div>
-        <div className="cover-do-vang-kim mt-6 max-w-md w-full rounded-3xl p-7 sm:p-8 text-center">
-          <h1 className="chu-vang-kim font-chieu-thu uppercase leading-none">
-            <span className="block text-[2rem] sm:text-4xl tracking-[0.06em]">GIA PHẢ DÒNG TỘC</span>
-            {store.settings.ten_ho?.trim() ? (
-              <span className="mt-1.5 block text-4xl sm:text-5xl tracking-[0.1em]">
-                HỌ {store.settings.ten_ho.trim().toLocaleUpperCase('vi-VN')}
-              </span>
-            ) : null}
-          </h1>
-          <p className="font-thu-phap mt-4 text-[2rem] sm:text-4xl font-bold leading-snug text-black [text-shadow:0_1px_0_rgba(255,220,140,0.45)]">
-            “{cauDaoHieu}”
-          </p>
+        <div className="relative mt-6 w-full max-w-xl">
+          <img
+            src="/images/login-cover.png"
+            alt="Gia phả dòng tộc Họ Đỗ Văn Chi Hai - Ngành Hai"
+            className="w-full h-auto rounded-3xl shadow-lg"
+          />
           <button
             type="button"
+            aria-label="Vào xem gia phả"
             onClick={() => { danhDauDaXemChao(); setLoginModalOpen(true); }}
-            className="nut-vao-gia-pha mt-7 w-full min-h-[52px] rounded-2xl px-6 py-3 cursor-pointer transition"
-          >
-            <span className="chu-vang-kim text-lg font-extrabold tracking-wide">Vào xem gia phả</span>
-          </button>
-          <p className="mt-4 text-xs sm:text-[13px] font-medium text-amber-100/95">
-            Đăng nhập bằng mật khẩu Thành Viên hoặc Admin
-          </p>
+            className="absolute left-[24%] right-[24%] top-[71%] h-[11%] cursor-pointer rounded-2xl bg-transparent"
+          />
         </div>
         <LoginModal
           open={loginModalOpen}
