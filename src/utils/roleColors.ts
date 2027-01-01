@@ -27,31 +27,31 @@ export interface RoleColors {
 
 const ROLE_COLORS: Record<Member['vai_tro'], RoleColors> = {
   xuat_dinh: {
-    headerHex: '#991b1b', // red-800
-    topBarClass: 'bg-red-800 text-red-50',
-    borderClass: 'border-red-700',
-    bgClass: 'bg-gradient-to-b from-red-50 to-white',
-    nameTextClass: 'text-red-950',
-    linkTextClass: 'text-red-800',
-    chipClass: 'border-red-700 bg-red-50 hover:bg-red-100 text-red-950',
+    headerHex: '#b5654d', // red-800
+    topBarClass: 'bg-[#b5654d] text-[#fff7ec]',
+    borderClass: 'border-[#c98a6b]',
+    bgClass: 'bg-gradient-to-b from-[#fdf1e3] to-[#fffaf1]',
+    nameTextClass: 'text-[#5c3324]',
+    linkTextClass: 'text-[#a85438]',
+    chipClass: 'border-[#c98a6b] bg-[#fdf1e3] hover:bg-[#f8e2cd] text-[#5c3324]',
   },
   vo_dau: {
-    headerHex: '#292524', // stone-800
-    topBarClass: 'bg-stone-800 text-stone-50',
-    borderClass: 'border-stone-800',
-    bgClass: 'bg-gradient-to-b from-stone-100 to-white',
-    nameTextClass: 'text-stone-900',
-    linkTextClass: 'text-stone-900',
-    chipClass: 'border-stone-800 bg-stone-100 hover:bg-stone-200 text-stone-900',
+    headerHex: '#7d6a58', // stone-800
+    topBarClass: 'bg-[#7d6a58] text-[#fff7ec]',
+    borderClass: 'border-[#a68f76]',
+    bgClass: 'bg-gradient-to-b from-[#f6efe4] to-[#fffaf1]',
+    nameTextClass: 'text-[#4a3828]',
+    linkTextClass: 'text-[#4a3828]',
+    chipClass: 'border-[#a68f76] bg-[#f6efe4] hover:bg-[#eee2cf] text-[#4a3828]',
   },
   con_gai: {
-    headerHex: '#0369a1', // sky-700
-    topBarClass: 'bg-sky-700 text-sky-50',
-    borderClass: 'border-sky-700',
-    bgClass: 'bg-gradient-to-b from-sky-50 to-white',
-    nameTextClass: 'text-sky-950',
-    linkTextClass: 'text-sky-800',
-    chipClass: 'border-sky-700 bg-sky-50 hover:bg-sky-100 text-sky-950',
+    headerHex: '#c47b8a', // sky-700
+    topBarClass: 'bg-[#c47b8a] text-[#fff7ec]',
+    borderClass: 'border-[#d8a3ae]',
+    bgClass: 'bg-gradient-to-b from-[#fbeef0] to-[#fffaf1]',
+    nameTextClass: 'text-[#63313d]',
+    linkTextClass: 'text-[#a85a6b]',
+    chipClass: 'border-[#d8a3ae] bg-[#fbeef0] hover:bg-[#f6dde1] text-[#63313d]',
   },
 };
 
